@@ -1,5 +1,5 @@
 class Aip < Formula
-  desc "Switch Claude Code, Codex and Gemini CLIs between accounts, locally or across a tailnet"
+  desc "Switch Claude Code, Codex and Gemini CLI accounts, locally or over a tailnet"
   homepage "https://github.com/NikaGeospatial/homebrew-aip"
   license "MIT"
 
