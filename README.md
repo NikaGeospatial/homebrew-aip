@@ -69,10 +69,17 @@ curl -fsSL https://raw.githubusercontent.com/NikaGeospatial/homebrew-aip/main/in
 This installs to `~/.local/bin` (set `AIP_INSTALL_DIR` to change it) after
 checking the download's SHA-256. Make sure that folder is on your `PATH`.
 
-Windows (PowerShell), or any platform by hand: download `aip_<os>_<arch>` from the
-[latest release](https://github.com/NikaGeospatial/homebrew-aip/releases/latest),
-and check it against `checksums.txt`. Windows builds are `aip_windows_amd64.exe`
-and `aip_windows_arm64.exe`.
+Windows (PowerShell):
+
+```powershell
+irm https://raw.githubusercontent.com/NikaGeospatial/homebrew-aip/main/install.ps1 | iex
+```
+
+This installs to `%LOCALAPPDATA%\aip\bin` and adds it to your user `PATH`.
+
+By hand on any platform: download `aip_<os>_<arch>` from the
+[latest release](https://github.com/NikaGeospatial/homebrew-aip/releases/latest)
+and check it against `checksums.txt`.
 
 aip needs the CLIs you want to switch (`claude`, `codex`, `gemini`) installed
 separately, and, for `@host` commands, [Tailscale](https://tailscale.com) and
