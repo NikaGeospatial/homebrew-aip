@@ -5,23 +5,23 @@ class Aip < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.0/aip_darwin_arm64"
-      sha256 "d2133a6b3bfba28838fb944804abb9f4f01fc4ed2f1e9b9815f2cf6dc4842555"
+      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.1/aip_darwin_arm64"
+      sha256 "078138659eb262143da943b3a1a4d23d459ff4ab6038f0dab9e28af32106e133"
     end
     on_intel do
-      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.0/aip_darwin_amd64"
-      sha256 "f86b493960f678755f3f2f8b75bf48224f56d6571ca09b16b077b08bbc897f26"
+      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.1/aip_darwin_amd64"
+      sha256 "d0aaa0fc434abe8b3c13307961b1c02acaabc451f0e2d729b3c973743f3743ca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.0/aip_linux_arm64"
-      sha256 "2bdf6bdf025bd6ecf8a2879b4c8a5587b8fa649c22cb36de725264d98637f4ab"
+      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.1/aip_linux_arm64"
+      sha256 "4018d9de4ce6a9a88adddd3c44efadb4f66ad8232aa2db8f47717fb7206e1b36"
     end
     on_intel do
-      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.0/aip_linux_amd64"
-      sha256 "c0d5cc1fea5a2c6630d1a65a79a94ed73c4f75301c2e7065c165b9a8293af83f"
+      url "https://github.com/NikaGeospatial/homebrew-aip/releases/download/v0.1.1/aip_linux_amd64"
+      sha256 "20d907b292df7bf677b2b6ec8831ac65b55299d87e41c53a802b9e7d21a8a743"
     end
   end
 
