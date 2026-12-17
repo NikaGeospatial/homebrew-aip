@@ -39,10 +39,14 @@ brew tap nikageospatial/aip
 brew install aip
 ```
 
-or in one line:
+or in one line: `brew install nikageospatial/aip/aip`.
+
+Recent Homebrew versions refuse formulas from third-party taps until you trust
+the tap. If you see `Refusing to load formula ... from untrusted tap`, run this once
+and install again:
 
 ```sh
-brew install nikageospatial/aip/aip
+brew trust --tap nikageospatial/aip
 ```
 
 ```sh
